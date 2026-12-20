@@ -1,0 +1,13 @@
+**/.gradle/
+**/build/
+**/libs/
+**/run/
+**/.runtime/
+**/.build/
+**/__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "carpetskyadditions",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "SkyBlock world generation and renewable resources for Carpet. Includes oak and acacia starts and the original trader command.",
+  "authors": [
+    "jsorrell",
+    "TreeOfSelf and Reborn contributors",
+    "1.21.4 compatibility build"
+  ],
+  "contact": {
+    "homepage": "https://github.com/TreeOfSelf/CarpetSkyAdditions-Reborn",
+    "sources": "https://github.com/TreeOfSelf/CarpetSkyAdditions-Reborn/tree/03a0b6c77578d8ba70ebb10d6517ee953ad61c4f"
+  },
+  "license": "MIT",
+  "icon": "assets/carpetskyadditions/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.jsorrell.carpetskyadditions.SkyAdditionsExtension"
+    ],
+    "modmenu": [
+      "com.jsorrell.carpetskyadditions.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "carpetskyadditions.mixins.json"
+  ],
+  "accessWidener": "carpetskyadditions.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "${mc_compatibility}",
+    "carpet": ">=1.4.161",
+    "fabric-object-builder-api-v1": "*",
+    "fabric-registry-sync-v0": "*",
+    "fabric-resource-loader-v0": "*",
+    "fabric-transitive-access-wideners-v1": "*",
+    "cloth-config2": ">=17.0.0 <18.0.0",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "13.x"
+  }
+}

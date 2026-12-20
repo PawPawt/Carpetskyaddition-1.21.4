@@ -1,0 +1,34 @@
+﻿地毯空岛附加模组  |  Minecraft Java 1.21.4  |  Fabric
+
+一、安装
+
+本次修订版为 compat.2。若已安装 compat.1，请先移出旧版，只留一个主模组。旧存档中已经生成的岛屿和结构不会被自动改写。
+
+1. 在 PCL2 中新建或选择独立的 1.21.4 Fabric 实例，使用 Java 21。测试使用 Fabric Loader 0.20.1。
+2. 关闭该实例，把安装包内 mods 文件夹中的 JAR 放进这个实例的 mods 文件夹。无需解压 JAR。
+3. 已装同一前置时只保留一份与 1.21.4 匹配的版本。原版、Reborn 和本兼容版使用同一个模组 ID，只能启用其中一个。独立主模组与安装包中的主模组完全相同。
+4. 本包提供 Fabric API 0.119.4、Carpet 1.4.161、Cloth Config 17.0.144 和 Mod Menu 13.0.4。Mod Menu 仅用于客户端图形设置，独立服务端请省略。不要把 1.21.4 的 JAR 放进旧的 1.20.4 或 1.20.6 实例。
+
+二、选择开局
+
+推荐用模组菜单进入 Carpet Sky Additions 的设置页，开启“将空岛世界类型设为默认”和“默认启用空岛数据包”，选择橡木或金合欢，保留“首次加载空岛世界时自动启用默认设置”，保存后再新建世界。
+空岛中默认关闭的三项为岩浆怪刷怪笼、随机末地折跃门和流浪商人出售熔岩桶。可在有权限的世界运行 /carpetskyadditions lavaFromWanderingTrader true 临时开启交易。需要持续生效时使用 /carpetskyadditions setDefault lavaFromWanderingTrader true。两条生成规则建议在探索对应区块前设置，已生成的区块不会自动补上结构。
+若只想这次玩空岛，在创建世界时将世界类型选为“空岛”，手动启用基础数据包 carpetskyadditions:skyblock。金合欢开局需要同时启用 carpetskyadditions:skyblock_acacia，并让它优先于基础包。仅选空岛世界类型可能缺少进度和配方。
+创建普通世界前，将上述两个默认开关关闭。要升级旧存档，请先复制整个存档，在副本上试用并保留原版本。没有在真实旧档上做升级验证。
+
+三、指令
+
+/carpetskyadditions                     查看扩展规则
+/carpetskyadditions renewableDiamonds   查看可再生钻石规则
+/skyisland new                          创建新岛，记下返回的编号
+/skyisland locate 1                     定位编号为 1 的已创建岛
+/skyisland join 1                       加入该岛并设置重生点
+/summontrader                           在附近合适的位置尝试生成流浪商人
+
+指令需要相应权限。流浪商人按原机制在周围寻找落脚点，小平台可能找不到位置。创建起始岛不需要执行这些指令。
+图形配置保存在 config/carpetskyadditions.toml。空岛的规则配置随世界保存在 carpetskyadditions.conf 和 carpet.conf。
+
+四、独立服务端
+
+只放主模组和三个必需前置。新建世界前，在 server.properties 使用 level-type=carpetskyadditions\:skyblock。保留 initial-enabled-packs 原有条目，把 carpetskyadditions\:skyblock 从 initial-disabled-packs 移至 initial-enabled-packs。金合欢开局再将 carpetskyadditions\:skyblock_acacia 追加在基础包后。现有世界不会因这些新建选项自动改成空岛。
+本次验证覆盖独立服务端初始化，实际运行测试使用单人世界的内置服务器。

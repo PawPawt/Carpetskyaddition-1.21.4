@@ -1,0 +1,10 @@
+﻿Carpet Sky Additions 原作 © 2021–2023 Jack Sorrell，MIT
+https://github.com/jsorrell/CarpetSkyAdditions/tree/39aa4350679036ec2a51a5c38afab5c7ea09fb68
+1.21.4 续作 TreeOfSelf 及贡献者，MIT
+https://github.com/TreeOfSelf/CarpetSkyAdditions-Reborn/tree/03a0b6c77578d8ba70ebb10d6517ee953ad61c4f
+本地兼容构建保留原许可。第三方前置为未修改的 Modrinth 发布文件，校验值见 dependencies.json。
+Fabric API  https://modrinth.com/mod/fabric-api/version/p96k10UR
+Fabric Carpet  https://modrinth.com/mod/carpet/version/aVB2lYQQ
+Cloth Config  https://modrinth.com/mod/cloth-config/version/TJ6o2sr4
+Cloth Config 源码  https://github.com/shedaniel/cloth-config
+Mod Menu  https://modrinth.com/mod/modmenu/version/qEKKsTqd

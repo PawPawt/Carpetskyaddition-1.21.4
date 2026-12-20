@@ -1,0 +1,30 @@
+[
+  {
+    "name": "fabric-api-0.119.4+1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+    "sha256": "d183bacb845167f09264c2f90322b7ecffe8826debda6f60e597889264bef4af",
+    "modid": "fabric-api",
+    "version": "0.119.4+1.21.4"
+  },
+  {
+    "name": "fabric-carpet-1.21.4-1.4.161+v241203.jar",
+    "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/aVB2lYQQ/fabric-carpet-1.21.4-1.4.161%2Bv241203.jar",
+    "sha256": "03114efd99c597a638643d8eb97b7dc485318c007750775d8a5e8c866b44ed76",
+    "modid": "carpet",
+    "version": "1.4.161+v241203"
+  },
+  {
+    "name": "cloth-config-17.0.144-fabric.jar",
+    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/TJ6o2sr4/cloth-config-17.0.144-fabric.jar",
+    "sha256": "1fda0c4a89d4f075e51b3eb5570a4912870656d252d806ea3091d2bbc06781ea",
+    "modid": "cloth-config",
+    "version": "17.0.144"
+  },
+  {
+    "name": "modmenu-13.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/qEKKsTqd/modmenu-13.0.4.jar",
+    "sha256": "9774ff929f747d913458d469b1ad539bc0c61294a8f3aa58fe89b1b212cfc066",
+    "modid": "modmenu",
+    "version": "13.0.4"
+  }
+]
