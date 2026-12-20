@@ -1,0 +1,245 @@
+﻿分类,项目,原包 1.20.6,兼容版 1.21.4,核对方式与结果
+原包规则,allayableVexes,允许恼鬼在音符盒按照正确顺序奏响后转化为悦灵 · 空岛初始值 true,同原包 · true,矿车比较器读出下一音符，无关事件被忽略，连续五个正确音符使恼鬼转化为悦灵
+原包规则,commandSkyIsland,启用 /skyisland 命令以生成新的出生平台 · 空岛初始值 ops,同原包 · ops,新建、定位和加入岛屿，分别验证缺省与自定义 sky_island 模板
+原包规则,coralErosion,含水的失活珊瑚和失活珊瑚扇附近有流动的水时可以产沙，火珊瑚可产红沙。珊瑚块不参与。 · 空岛初始值 true,同原包 · true,流动水中失活脑纹珊瑚掉沙，失活火珊瑚扇掉红沙
+原包规则,foxesSpawnWithSweetBerriesChance,狐狸带着甜浆果生成的概率 · 空岛初始值 0.2,同原包 · 0.2,将携带物品时的甜浆果概率调为 1 并触发装备选择，再恢复 0.2
+原包规则,gatewaysSpawnChorus,允许被末地折跃门生成的末地小岛上生成紫颂植株 · 空岛初始值 true,同原包 · true,在末地虚空调用折跃门落点生成，生成的小岛含紫颂植株
+原包规则,generateAncientCityPortals,在空岛世界中生成远古城市传送门框架 · 空岛初始值 true,同原包 · true,在远古城市中心找到 56 个强化深板岩和 1 个可召唤监守者的幽匿尖啸体
+原包规则,generateEndPortals,在空岛世界中生成末地传送门框架 · 空岛初始值 true,同原包 · true,要塞传送门房间内有 12 个传送门框架
+原包规则,generateMagmaCubeSpawners,在空岛世界中生成岩浆怪刷怪笼 · 空岛初始值 false,同原包 · false,开启规则后在堡垒遗迹藏宝室找到刷怪笼，核对其实体类型为岩浆怪
+原包规则,generateRandomEndGateways,在空岛世界中生成随机分布于末地外岛的末地折跃门 · 空岛初始值 false,同原包 · false,开启后按世界种子选择候选末地高地新区块，在生成的区块中找到末地折跃门
+原包规则,generateSilverfishSpawners,在空岛世界中生成蠹虫刷怪笼 · 空岛初始值 true,同原包 · true,要塞传送门房间内有 1 个刷怪笼
+原包规则,hugeMushroomsSpreadMycelium,允许大型蘑菇像大型云杉传播灰化土一样传播菌丝 · 空岛初始值 true,同原包 · true,生成巨型棕色蘑菇，检查泥土出现菌丝
+原包规则,lavaFromWanderingTrader,允许流浪商人售卖熔岩桶 · 空岛初始值 false,同原包 · false,默认没有新增熔岩桶交易，开启后用 16 颗绿宝石和 1 个桶交易 1 桶熔岩，限 1 次
+原包规则,lightningElectrifiesVines,允许闪电击中荧石时将附着于其上的藤蔓转化为发光地衣 · 空岛初始值 true,同原包 · true,直接触发及让闪电击中避雷针，均使荧石旁藤蔓变为发光地衣
+原包规则,maxWanderingTraderSpawnChance,流浪商人的最大生成概率 · 空岛初始值 0.075,同原包 · 0.075,设上限为 0.2，模拟计时到期并检查失败上限或成功重置值
+原包规则,poisonousPotatoesConvertSpiders,当玩家手持毒马铃薯右键点击蜘蛛时允许将其转化为洞穴蜘蛛 · 空岛初始值 true,同原包 · true,手持毒马铃薯与蜘蛛互动后生成洞穴蜘蛛
+原包规则,rammingWart,允许山羊在冲撞时破坏下界疣块掉落下界疣 · 空岛初始值 true,同原包 · true,调用山羊冲撞行为，前方下界疣块被破坏并掉落 1 至 2 个下界疣
+原包规则,renewableBuddingAmethysts,允许被方解石和平滑玄武岩包围的熔岩转化为紫水晶母岩 · 空岛初始值 true,同原包 · true,构造外壳并触发随机刻后，中心熔岩变为紫水晶母岩
+原包规则,renewableDeepslate,允许浓稠的药水将石头转化为深板岩，可以通过右键点击或者使用喷溅药水 · 空岛初始值 true,同原包 · true,手持、发射器、喷溅和滞留四条路径均可转化，检查返回玻璃瓶、滞留等待时间和 no_splash 限制
+原包规则,renewableDiamonds,允许下落的铁砧将一组煤炭块压成一个钻石 · 空岛初始值 true,同原包 · true,模拟下落铁砧造成伤害，64 个煤炭块消耗并生成 1 颗钻石
+原包规则,renewableDragonHeads,允许被闪电苦力怕杀死的末影龙掉落龙首 · 空岛初始值 true,同原包 · true,调用闪电苦力怕造成的致死掉落与龙死亡结算，得到 1 个龙首
+原包规则,renewableEchoShards,允许具有回声定位功能的生物（蝙蝠和海豚）被监守者的音波杀死时掉落回响碎片 · 空岛初始值 true,同原包 · true,监守者音波分别击杀蝙蝠和海豚，各产生 1 个回响碎片
+原包规则,renewableHeartsOfTheSea,允许海豚在被给予鱼时挖掘海洋之心 · 空岛初始值 true,同原包 · true,海豚获得鱼后，对准沙底推进挖掘目标，确认能取得海洋之心
+原包规则,renewableNetherrack,允许下界岩或菌岩生成在空中的下界传送门旁边 · 空岛初始值 true,同原包 · true,在下界虚空生成传送门，周围恰有 8 个下界岩或相应菌岩
+原包规则,renewableSwiftSneak,允许监守者附近的附魔台提供迅捷潜行的附魔 · 空岛初始值 true,同原包 · true,附魔台附近 2 格有监守者可出现，9 格时未出现。核对 20、21、28、35、86 五个附魔等级边界及临时标记清除
+原包规则,saplingsDieOnSand,允许树苗种在沙子上，树苗种在沙子上时会很快枯死成枯萎的灌木 · 空岛初始值 true,同原包 · true,沙上树苗经历随机刻后变为枯萎的灌木
+原包规则,shulkerSpawnsOnDragonKill,允许潜影贝在末影龙再次被击杀时生成在末地祭坛的基岩柱上 · 空岛初始值 true,同原包 · true,设置已击杀过龙的条件，结算再次击杀，在祭坛旁找到潜影贝
+原包规则,sniffersFromDrowneds,溺尸在生成时有时会手持一个嗅探兽蛋 · 空岛初始值 true,同原包 · true,反复触发溺尸生成发现副手嗅探兽蛋，破坏海龟蛋后在原蛋位放置并消耗副手蛋
+原包规则,spreadingCoral,允许珊瑚传播到附近的方解石上 · 空岛初始值 true,同原包 · true,用 8 个同类珊瑚块围住方解石，经历随机刻后转化成相同珊瑚块
+原包规则,spreadingSmallDripleaves,允许小型垂滴叶在某些情况下可以缓慢地传播到附近的方块上 · 空岛初始值 true,同原包 · true,黏土上、下半含水、上半不含水，亮度 6 不满足，亮度 5 成功传播
+原包规则,suspiciousSniffers,嗅探兽在某些情况下可以将沙子和沙砾转变为可疑的沙子和可疑的沙砾 · 空岛初始值 true,同原包 · true,核对铁粒和 no_iron，沙漠神殿内挖出带考古战利品的可疑的沙子
+原包规则,tallFlowersFromWanderingTrader,允许流浪商人售卖大型花 · 空岛初始值 true,同原包 · true,新增向日葵、丁香、玫瑰丛和牡丹，各 1 颗绿宝石换 1 朵，限 12 次
+原包规则,traderCamels,流浪商人在某些生物群系中生成时会骑乘骆驼 · 空岛初始值 true,同原包 · true,沙漠商人骑骆驼，平原商人带羊驼。检查拴绳、喂食、乘客限制、下马恢复和商人消失时一同移除
+原包规则,wanderingTraderSpawnRate,两次尝试生成流浪商人之间的间隔，单位为游戏刻。默认 24000 刻，即一个游戏日。 · 空岛初始值 24000,同原包 · 24000,将间隔调为 6000 刻，检查计时缩短、到期重置并恢复原值 24000
+新版扩展,blazeToBreeze,旧版无此项,烈焰人从下界进入主世界时会变为旋风人，使用命名牌命名的烈焰人不受影响。 · 空岛初始值 true,下界烈焰人到主世界转成旋风人，命名个体保持不变
+新版扩展,generateTrialChambers,旧版无此项,在空岛世界中生成试炼密室的关键结构。 · 空岛初始值 true,查找试炼密室入口，发现 2 个宝库和 1 个试炼刷怪笼，用旋风棒启用旋风人配置
+新版扩展,paleBlossomCreakingHeart,旧版无此项,在苍白之园，让苍白橡树树苗在张开的眼眸花附近长成，即可生成嘎枝之心。 · 空岛初始值 true,在苍白之园放置张开的眼眸花，让四棵苍白橡树树苗生长，观察到嘎枝之心
+Carpet 联动,renewableSponges,可再生海绵 · true,true,确认新建空岛时写入配置，两条 Carpet 规则均已开启。
+Carpet 联动,piglinsSpawningInBastions,堡垒遗迹猪灵生成 · true,true,确认新建空岛时写入配置，两条 Carpet 规则均已开启。
+图形设置,defaultToSkyBlockWorld,将空岛世界类型设为默认 · 默认 false,默认 false,核对类型和默认值，使用 Cloth Config 保存并重读设置，打开中文界面。
+图形设置,enableDatapackByDefault,默认启用空岛数据包 · 默认 false,默认 false,核对类型和默认值，使用 Cloth Config 保存并重读设置，打开中文界面。
+图形设置,initialTreeType,默认选择的初始树木类型 · 默认 Oak,默认 Oak,核对类型和默认值，使用 Cloth Config 保存并重读设置，打开中文界面。
+图形设置,autoEnableDefaultSettings,首次加载空岛世界时自动启用默认设置 · 默认 true,默认 true,核对类型和默认值，使用 Cloth Config 保存并重读设置，打开中文界面。
+指令,/skyisland new,按数据包创建新岛,已保留,分别验证默认平台和自定义高度的模板。
+指令,/skyisland locate,按编号定位岛屿,已保留,读取新岛位置，返回距离。
+指令,/skyisland join,加入编号对应的岛屿,已保留,执行 join 1 @p 后检查玩家位置和平台。
+指令,/summontrader,在附近的合适位置生成流浪商人,已保留,平地指令返回成功，另测沙漠骆驼与平原羊驼。
+战利品,minecraft:blocks/flowering_azalea_leaves,盛开的杜鹃树叶产生孢子花,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/creeper,骷髅击杀苦力怕，在要塞、堡垒遗迹、远古城市分别取得 otherside、Pigstep、唱片残片 5,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/enderman,抢夺 III 可掉多颗珍珠，另检查高草丛、大型蕨的拾取、放置与掉落,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/endermite,具备漂浮和缓降时可掉鞘翅，未附加效果时未掉落,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/piglin_brute,猪灵蛮兵可掉远古残骸,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/skeleton,蜘蛛骑士先击杀骷髅掉蜘蛛网,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/spider,蜘蛛骑士先击杀蜘蛛掉蜘蛛网,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:entities/zoglin,击杀僵尸疣猪兽掉猪鼻旗帜图案,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/cat_morning_gift,猫的晨礼出现附魔金苹果,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/fishing/junk,丛林钓鱼杂物出现可可豆,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/hero_of_the_village/armorer_gift,盔甲匠赠送熔岩桶,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/hero_of_the_village/toolsmith_gift,工具匠赠送熔岩桶,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/hero_of_the_village/weaponsmith_gift,武器匠赠送熔岩桶,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+战利品,minecraft:gameplay/piglin_bartering,猪灵以物易物出现镶金黑石,掉落配置一致,在内置服务器构造掉落条件，抽取并核对物品。
+配方,minecraft:netherite_upgrade_smithing_template,minecraft:netherite_upgrade_smithing_template × 2,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:calcite_from_blasting_diorite,minecraft:calcite × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。配方书分类 building → blocks。
+配方,skyblock:coal_ore,minecraft:coal_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:copper_ore,minecraft:copper_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_coal_ore,minecraft:deepslate_coal_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_copper_ore,minecraft:deepslate_copper_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_diamond_ore,minecraft:deepslate_diamond_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_emerald_ore,minecraft:deepslate_emerald_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_gold_ore,minecraft:deepslate_gold_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_iron_ore,minecraft:deepslate_iron_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_lapis_ore,minecraft:deepslate_lapis_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:deepslate_redstone_ore,minecraft:deepslate_redstone_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:diamond_horse_armor,minecraft:diamond_horse_armor × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:diamond_ore,minecraft:diamond_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:emerald_ore,minecraft:emerald_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:glow_berries,minecraft:glow_berries × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。配方书分类 food → misc。
+配方,skyblock:gold_ore,minecraft:gold_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:golden_horse_armor,minecraft:golden_horse_armor × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:iron_horse_armor,minecraft:iron_horse_armor × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:iron_ore,minecraft:iron_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:lapis_ore,minecraft:lapis_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:nether_gold_ore,minecraft:nether_gold_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:nether_quartz_ore,minecraft:nether_quartz_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:netherite_upgrade_smithing_template_from_netherite,minecraft:netherite_upgrade_smithing_template × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:redstone_ore,minecraft:redstone_ore × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。
+配方,skyblock:tuff_from_blasting_andesite,minecraft:tuff × 1,原料与产物一致,按原包材料和位置进行游戏内合成或烧炼，核对数量。配方书分类 building → blocks。
+奖励函数,skyblock:advancement_rewards/coast_armor_trim_smithing_template,发放 coast 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/dune_armor_trim_smithing_template,发放 dune 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/eye_armor_trim_smithing_template,发放 eye 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/rib_armor_trim_smithing_template,发放 rib 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/sentry_armor_trim_smithing_template,发放 sentry 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/silence_armor_trim_smithing_template,发放 silence 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/snout_armor_trim_smithing_template,发放 snout 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/spire_armor_trim_smithing_template,发放 spire 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/vex_armor_trim_smithing_template,发放 vex 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/ward_armor_trim_smithing_template,发放 ward 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+奖励函数,skyblock:advancement_rewards/wild_armor_trim_smithing_template,发放 wild 纹饰模板,文件逐字节一致,授予对应挑战进度，检查背包获得 1 个模板。
+结构模板,carpetskyadditions:desert_pyramid,原包 NBT,文件逐字节一致,核对模板文件哈希，测试出生岛或神殿结构判定。
+结构模板,carpetskyadditions:spawn_platform,原包 NBT,文件逐字节一致,核对模板文件哈希，测试出生岛或神殿结构判定。
+结构模板 · 金合欢,carpetskyadditions:spawn_platform,原包 NBT,文件逐字节一致,核对模板文件哈希，测试出生岛或神殿结构判定。
+世界生成,carpetskyadditions:configured_feature/end_gateway_island,原包数据,内容一致,核对数据标识和内容。
+世界生成,carpetskyadditions:configured_feature/spawn_platform,原包数据,内容一致,核对数据标识和内容。
+世界生成,carpetskyadditions:world_preset/skyblock,原包数据,内容一致,核对数据标识和内容。
+标签,carpetskyadditions:worldgen/biome/wandering_trader_spawns_on_camel,原包数据,内容一致,核对数据标识和内容。
+标签,minecraft:worldgen/world_preset/normal,原包数据,内容一致,核对数据标识和内容。
+标签,minecraft:block/enderman_holdable,原包数据,内容一致,核对数据标识和内容。
+标签,skyblock:item/creeper_drop_music_discs_ancient_city,原包数据,内容一致,核对数据标识和内容。
+标签,skyblock:item/creeper_drop_music_discs_bastion,原包数据,内容一致,核对数据标识和内容。
+标签,skyblock:item/creeper_drop_music_discs_stronghold,原包数据,内容一致,核对数据标识和内容。
+进度,minecraft:nether/loot_bastion,解锁配方,1 项判定一致,impossible。已比较条件、依赖和奖励。
+进度,skyblock:challenges/all_banner_patterns,获取所有旗帜图案,6 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:challenges/all_light_sources,获得所有光源,59 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:challenges/all_purpur_blocks_levitated,在受到漂浮效果时合成所有紫珀块及其变种,7 项判定一致,recipe_crafted。已比较条件、依赖和奖励。
+进度,skyblock:challenges/find_woodland_mansion,通过林地探险家地图找到一所林地府邸,1 项判定一致,location。已比较条件、依赖和奖励。
+进度,skyblock:challenges/kill_wither_in_fortress,在下界要塞中杀死一只凋灵,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:challenges/play_every_music_disc,播放所有音乐唱片,16 项判定一致,item_used_on_block。已比较条件、依赖和奖励。
+进度,skyblock:challenges/recreate_desert_pyramid,建造一个精确的沙漠神殿然后在中心蓝色陶瓦上献祭（杀死） 一只尸壳,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:challenges/root,有偿的空岛挑战,1 项判定一致,tick。已比较条件、依赖和奖励。
+进度,skyblock:challenges/sail_30km,在船上行驶30千米,1 项判定一致,location。已比较条件、依赖和奖励。
+进度,skyblock:challenges/spyglass_at_all_animals,在可视距离内用望远镜看所有动物,40 项判定一致,using_item。已比较条件、依赖和奖励。
+进度,skyblock:challenges/war_pigs,杀死一只猪灵蛮兵时戴着猪灵头颅同时骑着一只猪,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:challenges/warden_hit_with_resistance,在穿戴整套的保护IV下界合金盔甲并且带有抗性提升IV药水效果（神龟药水II）的情况下被监守者攻击,1 项判定一致,entity_hurt_player。已比较条件、依赖和奖励。
+进度,skyblock:progression/all_archaeology_items,挖掘所有的考古战利品,25 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/all_saplings,从流浪商人处交易得到所有种类的树苗,7 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/all_wandering_trader_trades,购买（在空岛模式中）独属于流浪商人的所有物品,26 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/allay_vex,通过在音符盒弹奏正确旋律的方式安抚一只恼鬼并将其转化为悦灵,1 项判定一致,allay_vex。已比较条件、依赖和奖励。
+进度,skyblock:progression/ancient_debris,堡垒遗迹中杀死一只猪灵蛮兵以获得一个远古残骸,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/blasted_rock,将闪长岩或安山岩烧制为方解石或凝灰岩,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/boat_with_witch,在一条有女巫的船上躲过她投掷的药水,1 项判定一致,started_riding。已比较条件、依赖和奖励。
+进度,skyblock:progression/bone_block,使用骨粉合成骨块来获得额外的防火方块,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/bone_meal,用骨头分解成骨粉来催熟树苗,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/breed_pigs,繁衍第一只猪,1 项判定一致,bred_animals。已比较条件、依赖和奖励。
+进度,skyblock:progression/cauldron,合成一个炼药锅以接取雨水,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/coal,击败一只凋灵骷髅以获得煤炭,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/cobblestone,修建一个刷石机,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/cobweb,击杀蜘蛛骑士以获得蜘蛛网,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/cocoa_beans,在丛林钓得可可豆,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/complete_bartering,获得可以和猪灵交易得到的所有物品,7 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/convert_spider,通过毒马铃薯将一只蜘蛛转化为洞穴蜘蛛,1 项判定一致,convert_spider。已比较条件、依赖和奖励。
+进度,skyblock:progression/cure_zombie_villager,利用女巫投掷的虚弱药水救治一个僵尸村民,1 项判定一致,cured_zombie_villager。已比较条件、依赖和奖励。
+进度,skyblock:progression/dead_bush,通过放置在沙子上杀死一株树苗,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/deepslate,使用浓稠的药水将石头转化为深板岩,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/diamond,众所周知，下落的铁砧堪比大自然的鬼斧神工,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/diamond_horse_armor,使用钻石马铠武装你的马,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/dragon_head,用闪电苦力怕击败一只末影龙以取得它的头颅,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/echo_shard,使用监守者的音波尖啸杀一只蝙蝠或海豚以取得回响碎片,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/elytra,从浮空的末影螨身上得到一对鞘翅,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/emerald,通过交易取得绿宝石,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/enchanted_golden_apple,在猫咪的晨起赠礼中获得一个附魔金苹果,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/generate_chorus,在末地折跃门生成的小岛上找到紫颂植物,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/generate_geode,生成紫水晶母岩,1 项判定一致,generate_geode。已比较条件、依赖和奖励。
+进度,skyblock:progression/generate_suspicious_loot_table,通过嗅探兽在可疑的沙子或沙砾里发现宝藏,6 项判定一致,player_generates_container_loot。已比较条件、依赖和奖励。
+进度,skyblock:progression/glow_berries,使用荧光墨囊与甜浆果合成发光浆果,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/glow_lichen,将一些藤蔓转化为发光地衣,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/glowstone,合成一些萤石用于照明,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/go_down,低处刷怪更多,1 项判定一致,tick。已比较条件、依赖和奖励。
+进度,skyblock:progression/gold_nugget,通过闪电转化一些僵尸猪人，然后杀死他们获得金粒,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/golden_apple,合成一个金苹果,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/gravel,从猪灵交易中获得砂砾,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/heart_of_the_sea,给海豚点礼物，说不定它会给你一个惊喜,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/iron_farm,通过刷铁机获得整组的铁锭,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/iron_ingot,杀死僵尸以获得铁,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_drowned,击杀一只溺尸以获取铜锭,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_shulker,击败一只从末影龙尸体上诞生的潜影贝,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_skeleton,击杀一只骷髅以获得它的骨头,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_spider,击杀一只蜘蛛获取线,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_witch,击杀一只女巫,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/kill_zombie,杀死第一只僵尸,1 项判定一致,player_killed_entity。已比较条件、依赖和奖励。
+进度,skyblock:progression/lava_bucket,从工具商手中获得一个熔岩桶,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/lightning_rod,建造避雷针来劈猪,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/log,获得第一块橡木原木,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/max_coral_suitability,在珊瑚附近放置方解石珊瑚将生长,1 项判定一致,placed_block。已比较条件、依赖和奖励。
+进度,skyblock:progression/moss_block,从流浪商人手中购得一个苔藓块,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/music_disc_5,"骷髅在远古城市中射杀苦力怕时会掉落""5""的唱片残片，集齐它们然后合成完整的唱片",1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/music_disc_otherside,"获得骷髅在要塞中射杀苦力怕掉落的唱片""otherside""",1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/music_disc_pigstep,"获得骷髅在堡垒遗迹中射杀苦力怕掉落的唱片""Pigstep""",1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/nether_wart,让一只山羊撞击地狱疣块,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/netherrack,挖一些伴随下界传送门生成的下界岩,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/ore,在锻造台中合成一种矿石,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。图标或显示文案有版本调整。
+进度,skyblock:progression/pointed_dripstone,从流浪商人处购买滴水石锥以获得无限熔岩,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/quartz,和猪灵交易获得下界石英,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/red_bed,做一张红色的床,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/redstone,从女巫手中获得一些红石,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/ride_camel,骑上沙漠流浪商人的骆驼,1 项判定一致,started_riding。已比较条件、依赖和奖励。
+进度,skyblock:progression/root,无中生有,1 项判定一致,tick。已比较条件、依赖和奖励。
+进度,skyblock:progression/sand,使用水流冲刷失活的珊瑚以生成沙子或红沙,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/sapling,种下你的第一棵树苗,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/sculk_catalyst,击杀一个监守者以获得幽匿催发体,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/silk_touch,获取一个精准采集工具，这样你就可以轻松地搬运草方块了,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。图标或显示文案有版本调整。
+进度,skyblock:progression/sniffer_egg,当一个手持一个嗅探兽蛋的溺尸踩踏海龟蛋时杀死他以获得嗅探兽蛋,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/snout,击杀僵尸疣猪兽以获得猪鼻旗帜,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/soul_sand,和猪灵交易获得灵魂沙,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/soul_soil,通过合成灵魂营火再破坏的方式将灵魂沙转化成灵魂土,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/sponge,击杀一只通过雷击的方式从守卫者转化成的远古守卫者来获得海绵,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/spore_blossom,从盛开的杜鹃花丛中获得孢子花,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/spread_coral,在珊瑚附近放置方解石可以使珊瑚传播到方解石上,1 项判定一致,placed_block。已比较条件、依赖和奖励。
+进度,skyblock:progression/spread_small_dripleaf,在它能扩散的地方放小型垂滴叶,1 项判定一致,placed_block。已比较条件、依赖和奖励。
+进度,skyblock:progression/sweet_berries,从狐狸嘴中获得浆果,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/swift_sneak,为靴子进行迅捷潜行附魔,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/tall_flowers,通过流浪商人交易获得全部高花丛,4 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/tall_plants,通过击杀拾起高草或高蕨的末影人来获得他们手中的物品,2 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/the_end,抵达末地,1 项判定一致,changed_dimension。已比较条件、依赖和奖励。
+进度,skyblock:progression/the_nether,深入下界,1 项判定一致,changed_dimension。已比较条件、依赖和奖励。
+进度,skyblock:progression/trapdoor,趴下并对着置于方块底部的活板门放置方块以搭建向下的天梯,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/village_hero,拯救村子，然后成为英雄,1 项判定一致,hero_of_the_village。已比较条件、依赖和奖励。
+进度,skyblock:progression/wandering_trader,进行你与流浪商人的第一次交易,1 项判定一致,villager_trade。已比较条件、依赖和奖励。
+进度,skyblock:progression/water_bucket,从灌满的炼药锅中接取一桶水,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/wheat,建造一个小麦农场,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:progression/zombie_crop,从僵尸的掉落物中获取胡萝卜和土豆，然后建造农场开始养猪,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度,skyblock:recipes/building_blocks/calcite_from_blasting_diorite,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/coal_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/copper_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_coal_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_copper_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_diamond_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_emerald_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_gold_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_iron_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_lapis_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/deepslate_redstone_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/diamond_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/emerald_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/gold_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/iron_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/lapis_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/nether_gold_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/nether_quartz_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/redstone_ore,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/building_blocks/tuff_from_blasting_andesite,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/food/glow_berries,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/misc/diamond_horse_armor,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/misc/golden_horse_armor,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/misc/iron_horse_armor,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度,skyblock:recipes/misc/netherite_upgrade_smithing_template_from_netherite,解锁配方,2 项判定一致,"inventory_changed, recipe_unlocked。已比较条件、依赖和奖励。"
+进度 · 金合欢,skyblock:progression/all_saplings,从流浪商人处交易得到所有种类的树苗,7 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/all_wandering_trader_trades,购买（在空岛模式中）独属于流浪商人的所有物品,26 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/allay_vex,通过在音符盒弹奏正确旋律的方式安抚一只恼鬼并将其转化为悦灵,1 项判定一致,allay_vex。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/apple_sapling,从流浪商人那里购买一个橡树树苗或者四个深色橡树树苗,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/emerald,通过狐狸或考古获得绿宝石,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/enchanted_golden_apple,在猫咪的晨起赠礼中获得一个附魔金苹果,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/log,获得第一块金合欢原木,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/sapling,种下你的第一棵金合欢树苗,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/the_nether,深入下界,1 项判定一致,changed_dimension。已比较条件、依赖和奖励。
+进度 · 金合欢,skyblock:progression/trapdoor,趴下并对着置于方块底部的活板门放置方块以搭建向下的天梯,1 项判定一致,inventory_changed。已比较条件、依赖和奖励。

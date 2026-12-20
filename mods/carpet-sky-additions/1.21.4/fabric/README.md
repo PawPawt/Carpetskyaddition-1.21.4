@@ -1,6 +1,6 @@
 # Carpet Sky Additions · 1.21.4 Fabric
 
-**6.1.2-compat.2**　[含前置安装包](https://raw.githubusercontent.com/PawPawt/Minecraft-Mods/main/mods/carpet-sky-additions/1.21.4/fabric/downloads/%E7%A9%BA%E5%B2%9B1.21.4-Fabric-%E5%90%AB%E5%89%8D%E7%BD%AE.zip) · [主模组 JAR](https://raw.githubusercontent.com/PawPawt/Minecraft-Mods/main/mods/carpet-sky-additions/1.21.4/fabric/downloads/carpetskyadditions-1.21.4-6.1.2-compat.2.jar) · [SHA-256 校验值](SHA256SUMS)
+**6.1.2-compat.2**　[含前置安装包](https://raw.githubusercontent.com/PawPawt/Carpetskyaddition-1.21.4/main/mods/carpet-sky-additions/1.21.4/fabric/downloads/%E7%A9%BA%E5%B2%9B1.21.4-Fabric-%E5%90%AB%E5%89%8D%E7%BD%AE.zip) · [主模组 JAR](https://raw.githubusercontent.com/PawPawt/Carpetskyaddition-1.21.4/main/mods/carpet-sky-additions/1.21.4/fabric/downloads/carpetskyadditions-1.21.4-6.1.2-compat.2.jar) · [SHA-256 校验值](SHA256SUMS)
 
 本兼容版基于 [jsorrell 的 4.4.2](https://github.com/jsorrell/CarpetSkyAdditions/tree/39aa4350679036ec2a51a5c38afab5c7ea09fb68) 和 [TreeOfSelf 维护的 Reborn 6.1.2](https://github.com/TreeOfSelf/CarpetSkyAdditions-Reborn/tree/03a0b6c77578d8ba70ebb10d6517ee953ad61c4f) 制作。沿用原模组 ID 和 [MIT 许可](LICENSE)，属于社区兼容构建。
 
@@ -61,7 +61,7 @@ python3 prepare_dependencies.py
 
 ## 测试与复核
 
-[游戏实测记录](docs/1.21.4-游戏实测记录.txt) · [测试证据 ZIP](https://raw.githubusercontent.com/PawPawt/Minecraft-Mods/main/mods/carpet-sky-additions/1.21.4/fabric/docs/1.21.4-%E6%B8%B8%E6%88%8F%E5%AE%9E%E6%B5%8B%E8%AF%81%E6%8D%AE.zip) · [机制对照 HTML](https://raw.githubusercontent.com/PawPawt/Minecraft-Mods/main/mods/carpet-sky-additions/1.21.4/fabric/docs/%E5%8E%9F%E5%8C%85%E6%9C%BA%E5%88%B6%E9%80%90%E9%A1%B9%E5%AF%B9%E7%85%A7.html) · [测试代码](QA/)
+[游戏实测记录](docs/1.21.4-游戏实测记录.txt) · [测试证据 ZIP](https://raw.githubusercontent.com/PawPawt/Carpetskyaddition-1.21.4/main/mods/carpet-sky-additions/1.21.4/fabric/docs/1.21.4-%E6%B8%B8%E6%88%8F%E5%AE%9E%E6%B5%8B%E8%AF%81%E6%8D%AE.zip) · [原包机制对照表（在线搜索与筛选）](https://pawpawt.github.io/Carpetskyaddition-1.21.4/) · [GitHub 表格版](docs/原包机制逐项对照.csv) · [测试代码](QA/)
 
 实测包含 11 组隔离新档。测试会自动搭建条件，部分项目通过游戏事件或预设统计值完成。未做真人多人长时间运行与真实旧档升级验证。测试证据中的补测晚于首轮机制对照表，具体范围以游戏实测记录为准。
 
